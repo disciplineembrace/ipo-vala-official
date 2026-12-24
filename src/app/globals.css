@@ -1,0 +1,59 @@
+@import "tailwindcss";
+
+/* IPO VALA OFFICIAL — brand theme (from uploaded brand design)
+   Navy #16264A · Primary Blue #1D4FD8 · Green #16A34A · Brand Red #C8102E
+   Light background, white cards, black footer accents. */
+:root {
+  --background: #f4f6fb;
+  --foreground: #16264a;
+  --navy: #16264a;
+  --navy-deep: #0d1730;
+  --blue: #1d4fd8;
+  --blue-dark: #1a46c4;
+  --green: #16a34a;
+  --green-dark: #128a3e;
+  --red: #c8102e;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+}
+
+/* Force light theme: this is a data platform where color semantics
+   (green = gain, red = loss) must stay unambiguous. */
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family:
+    "Inter", "Noto Sans Gujarati", -apple-system, BlinkMacSystemFont,
+    "Segoe UI", Roboto, Arial, sans-serif;
+  font-feature-settings: "tnum";
+}
+
+/* Gujarati text gets proper script rendering even inside latin-first stacks. */
+.gu,
+[lang="gu"] {
+  font-family: "Noto Sans Gujarati", "Inter", -apple-system, sans-serif;
+  line-height: 1.65;
+}
+
+/* Tabular numbers for financial tables. */
+table.financial {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Brand green CTA (navbar "Get Started"). */
+.cta-green {
+  background: linear-gradient(90deg, #1fae54 0%, #128a3e 100%);
+}
+.cta-green:hover {
+  background: linear-gradient(90deg, #1b9d4c 0%, #107a36 100%);
+}
+
+/* Soft card shadow used across the light theme. */
+.card-shadow {
+  box-shadow:
+    0 1px 2px rgba(22, 38, 74, 0.05),
+    0 8px 24px -12px rgba(22, 38, 74, 0.12);
+}

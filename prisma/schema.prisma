@@ -1,0 +1,244 @@
+// IPO VALA OFFICIAL — Database schema (source of truth)
+// Local sandbox / self-hosting: provider "sqlite" (this file).
+// Production (Vercel + Neon/Supabase): scripts/make-pg-schema.mjs derives
+// prisma/schema.postgres.prisma (provider "postgresql") from this file —
+// never edit that copy. The app picks the driver adapter automatically
+// from the DATABASE_URL protocol (see src/lib/prisma.ts).
+
+generator client {
+  provider = "prisma-client"
+  output   = "../src/generated/prisma"
+}
+
+datasource db {
+  provider = "sqlite"
+}
+
+model Ipo {
+  id            Int       @id @default(autoincrement())
+  slug          String    @unique
+  name          String
+  exchange      String // NSE | BSE | NSE+BSE | SSE
+  board         String // MAINBOARD | SME
+  sector        String
+  status        String // UPCOMING | OPEN | CLOSED | LISTED | WITHDRAWN
+  isDemo        Boolean   @default(false)
+  dataAsOf      DateTime?
+
+  // Timeline
+  openDate      DateTime?
+  closeDate     DateTime?
+  allotmentDate DateTime?
+  listingDate   DateTime?
+
+  // Issue structure (₹ crore unless noted)
+  priceLow     Float?
+  priceHigh    Float?
+  issuePrice   Float? // final issue price (₹/share)
+  lotSize      Int?
+  freshIssueCr Float?
+  ofsCr        Float?
+  issueSizeCr  Float?
+
+  // Valuation
+  pe         Float? // P/E at issue price
+  peerPe     Float? // peer median P/E
+  pb         Float?
+  mcapPostCr Float?
+
+  // RHP due-diligence inputs (null = not yet verified from filings)
+  topCustomerPct        Float?
+  top3CustomersPct      Float?
+  topSupplierPct        Float?
+  relatedPartyTxnPct    Float?
+  promoterHoldingPct    Float?
+  pledgePct             Float?
+  auditorTier           String? // BIG | MID | SMALL
+  auditorChangedRecently Boolean?
+  boardIndependent      Boolean?
+  orderBookToRevenue    Float?
+  orderBookTrend        String? // GROWING | FLAT | DECLINING
+  ordersApplicable      Boolean?
+  freshForGrowthPct     Float?
+  materialLitigation    String? // NONE | MINOR | SIGNIFICANT | MAJOR
+  businessQuality       String? // A | B | C | D (analyst input, source-logged)
+  industryTailwind      String? // STRONG | MILD | FLAT | HEADWIND
+  managementTrackRecord String? // A | B | C | D
+  growthVisibility      String? // A | B | C | D
+
+  // Subscription (final, x times)
+  subTotal  Float?
+  subQib    Float?
+  subNii    Float?
+  subRetail Float?
+  subAsOf   DateTime?
+
+  // Grey Market Premium — UNOFFICIAL by definition
+  gmp       Float? // ₹ per share
+  gmpPct    Float? // gmp as % of issue price
+  gmpAsOf   DateTime?
+  gmpSource String?
+
+  // Listing result
+  listingPrice   Float?
+  listingGainPct Float?
+
+  // Post-listing tracking prices (₹, recorded on the tracking date)
+  cmp30  Float?
+  cmp90  Float?
+  cmp180 Float?
+  cmp365 Float?
+
+  // Registrar / allotment
+  registrar    String?
+  registrarUrl String?
+
+  // Narrative
+  about     String?
+  notes     String?
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  financials  Financial[]
+  gmpRecords  GmpRecord[]
+  subRecords  SubscriptionRecord[]
+  scorecards  Scorecard[]
+  predictions Prediction[]
+  evidences   EvidenceItem[]
+}
+
+model Financial {
+  id            Int     @id @default(autoincrement())
+  ipo           Ipo     @relation(fields: [ipoId], references: [id])
+  ipoId         Int
+  fyLabel       String // FY23 | FY24 | FY25 ...
+  revenueCr     Float?
+  expensesCr    Float?
+  ebitdaCr      Float?
+  patCr         Float?
+  cfoCr         Float? // cash flow from operations
+  cfiCr         Float?
+  cffCr         Float?
+  debtCr        Float?
+  equityCr      Float?
+  receivablesCr Float?
+  roePct        Float?
+  rocePct       Float?
+  epsRs         Float?
+  isRestated    Boolean @default(false)
+  source        String?
+
+  @@unique([ipoId, fyLabel])
+}
+
+model GmpRecord {
+  id         Int      @id @default(autoincrement())
+  ipo        Ipo      @relation(fields: [ipoId], references: [id])
+  ipoId      Int
+  date       DateTime
+  gmpRs      Float
+  gmpPct     Float
+  sourceType String   @default("UNOFFICIAL") // UNOFFICIAL | DEMO
+  source     String?
+  note       String?
+}
+
+model SubscriptionRecord {
+  id     Int      @id @default(autoincrement())
+  ipo    Ipo      @relation(fields: [ipoId], references: [id])
+  ipoId  Int
+  day    Int? // 1,2,3 or null = final
+  label  String?
+  qib    Float?
+  nii    Float?
+  retail Float?
+  total  Float?
+  asOf   DateTime?
+  source String?
+}
+
+model Scorecard {
+  id            Int      @id @default(autoincrement())
+  ipo           Ipo      @relation(fields: [ipoId], references: [id])
+  ipoId         Int
+  modelVersion  String
+  totalScore    Float
+  maxAssessable Float // points assessable given available data
+  coverage      Float // % of 100 points that could be assessed
+  categories    String // JSON breakdown
+  missingData   String // JSON list of unavailable inputs
+  verdict       String // APPLY | CONSIDER | AVOID | INSUFFICIENT_DATA
+  rationale     String?
+  createdAt     DateTime @default(now())
+}
+
+model Prediction {
+  id            Int      @id @default(autoincrement())
+  ipo           Ipo      @relation(fields: [ipoId], references: [id])
+  ipoId         Int
+  modelType     String // LISTING | LONG_TERM
+  modelVersion  String
+  probPositive  Float? // 0..1
+  expReturnLow  Float? // %
+  expReturnHigh Float? // %
+  riskLevel     String? // LOW | MEDIUM | HIGH
+  confidence    Float? // 0..100 data completeness
+  inputs        String // JSON snapshot — pre-listing data only (no leakage)
+  isBacktest    Boolean  @default(false)
+  createdAt     DateTime @default(now())
+  outcome       Outcome?
+}
+
+model Outcome {
+  id                   Int      @id @default(autoincrement())
+  prediction           Prediction @relation(fields: [predictionId], references: [id])
+  predictionId         Int      @unique
+  actualListingGainPct Float?
+  ret30                Float?
+  ret90                Float?
+  ret180               Float?
+  ret365               Float?
+  recordedAt           DateTime @default(now())
+  source               String?
+}
+
+model EvidenceItem {
+  id         Int     @id @default(autoincrement())
+  ipo        Ipo     @relation(fields: [ipoId], references: [id])
+  ipoId      Int
+  claim      String
+  source     String
+  sourceUrl  String?
+  sourceDate String?
+  status     String // VERIFIED | PARTIALLY_VERIFIED | UNVERIFIED | DATA_UNAVAILABLE
+  note       String?
+}
+
+model ModelVersion {
+  id        Int     @id @default(autoincrement())
+  name      String  @unique
+  modelType String // LISTING | FUNDAMENTAL | LONG_TERM
+  version   String
+  weights   String // JSON — full weight table for transparency
+  notes     String?
+  active    Boolean @default(true)
+  createdAt DateTime @default(now())
+}
+
+model MarketSnapshot {
+  id           Int      @id @default(autoincrement())
+  date         DateTime
+  niftyLevel   Float?
+  change20dPct Float?
+  sentiment    String // RISK_ON | NEUTRAL | RISK_OFF
+  source       String?
+  isDemo       Boolean  @default(false)
+}
+
+model AdminAction {
+  id        Int      @id @default(autoincrement())
+  action    String
+  detail    String
+  createdAt DateTime @default(now())
+}

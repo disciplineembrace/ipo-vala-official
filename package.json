@@ -1,0 +1,46 @@
+{
+  "name": "ipo-vala-official",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint",
+    "postinstall": "prisma generate",
+    "seed": "tsx prisma/seed.ts",
+    "db:push": "prisma db push",
+    "db:pg:generate": "node scripts/make-pg-schema.mjs && prisma generate --schema prisma/schema.postgres.prisma",
+    "db:pg:push": "node scripts/make-pg-schema.mjs && prisma db push --schema prisma/schema.postgres.prisma",
+    "db:pg:seed": "tsx prisma/seed.ts",
+    "vercel-build": "npm run db:pg:generate && next build"
+  },
+  "dependencies": {
+    "@prisma/adapter-better-sqlite3": "^7.10.1",
+    "@prisma/adapter-pg": "^7.10.1",
+    "@prisma/client": "^7.10.1",
+    "better-sqlite3": "^13.2.0",
+    "next": "16.5.3",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/turbopack": "4.3.3",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^10",
+    "eslint-config-next": "16.5.3",
+    "prisma": "^7.10.1",
+    "tailwindcss": "4.3.3",
+    "tsx": "^4.23.16",
+    "typescript": "^5"
+  },
+  "allowScripts": {
+    "@prisma/engines@7.10.1": true,
+    "prisma@7.10.1": true,
+    "@prisma/client@7.10.1": true,
+    "better-sqlite3@12.11.1": true,
+    "better-sqlite3@13.2.0": true
+  }
+}
