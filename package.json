@@ -13,6 +13,8 @@
     "db:pg:generate": "node scripts/make-pg-schema.mjs && prisma generate --schema prisma/schema.postgres.prisma",
     "db:pg:push": "node scripts/make-pg-schema.mjs && prisma db push --schema prisma/schema.postgres.prisma",
     "db:pg:seed": "tsx prisma/seed.ts",
+    "data:export": "tsx scripts/export-data.ts",
+    "data:import": "tsx scripts/import-data.ts",
     "vercel-build": "npm run db:pg:generate && next build"
   },
   "dependencies": {

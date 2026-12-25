@@ -1,0 +1,86 @@
+[
+  {
+    "id": 1,
+    "ipoId": 1,
+    "day": null,
+    "label": "Final / captured snapshot",
+    "qib": 1.92,
+    "nii": 4.39,
+    "retail": 1.92,
+    "total": 2.45,
+    "asOf": "2026-12-24T00:00:00.000Z",
+    "source": "Groww / exchange-reported tracker"
+  },
+  {
+    "id": 2,
+    "ipoId": 2,
+    "day": null,
+    "label": "Final / captured snapshot",
+    "qib": 1,
+    "nii": 0.61,
+    "retail": 1.18,
+    "total": 1.01,
+    "asOf": "2026-12-24T00:00:00.000Z",
+    "source": "Groww / exchange-reported tracker"
+  },
+  {
+    "id": 3,
+    "ipoId": 3,
+    "day": null,
+    "label": "Final / captured snapshot",
+    "qib": 0,
+    "nii": 0.29,
+    "retail": 0.95,
+    "total": 0.25,
+    "asOf": "2026-12-24T00:00:00.000Z",
+    "source": "Groww / exchange-reported tracker"
+  },
+  {
+    "id": 4,
+    "ipoId": 5,
+    "day": null,
+    "label": "Final / captured snapshot",
+    "qib": 2.46,
+    "nii": 2.97,
+    "retail": 0.24,
+    "total": 1.11,
+    "asOf": "2026-12-24T00:00:00.000Z",
+    "source": "Groww / exchange-reported tracker"
+  },
+  {
+    "id": 5,
+    "ipoId": 6,
+    "day": null,
+    "label": "Final / captured snapshot",
+    "qib": 4.35,
+    "nii": 2.59,
+    "retail": 4.4,
+    "total": 3.71,
+    "asOf": "2026-12-24T00:00:00.000Z",
+    "source": "Groww / exchange-reported tracker"
+  },
+  {
+    "id": 6,
+    "ipoId": 8,
+    "day": null,
+    "label": "Final / captured snapshot",
+    "qib": 123.87,
+    "nii": 22.04,
+    "retail": 2.53,
+    "total": 39.17,
+    "asOf": "2026-12-16T00:00:00.000Z",
+    "source": "Groww / exchange-reported tracker"
+  },
+  {
+    "id": 7,
+    "ipoId": 9,
+    "day": null,
+    "label": "Final / captured snapshot",
+    "qib": 4.95,
+    "nii": null,
+    "retail": 0.46,
+    "total": 1.52,
+    "asOf": "2026-11-23T00:00:00.000Z",
+    "source": "Groww / exchange-reported tracker"
+  }
+]

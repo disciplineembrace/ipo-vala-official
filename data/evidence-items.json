@@ -1,0 +1,522 @@
+[
+  {
+    "id": 1,
+    "ipoId": 1,
+    "claim": "Price band ₹134–142; issue opens 22 Dec and closes 24 Dec 2026; listing 30 Dec 2026.",
+    "source": "Zerodha IPO directory",
+    "sourceUrl": "https://zerodha.com/ipo",
+    "sourceDate": "2026-12-24",
+    "status": "PARTIALLY_VERIFIED",
+    "note": "Tracker listing; RHP not yet read by this platform."
+  },
+  {
+    "id": 2,
+    "ipoId": 1,
+    "claim": "Issue size ₹400 Cr (specialty chemicals sector).",
+    "source": "Global Capital IPO alert / IPO Central",
+    "sourceUrl": "https://www.facebook.com/globecapital/posts/1686498190183225",
+    "sourceDate": "2026-12-21",
+    "status": "PARTIALLY_VERIFIED",
+    "note": null
+  },
+  {
+    "id": 3,
+    "ipoId": 1,
+    "claim": "Final subscription: Total 2.45x | QIB 1.92x | NII 4.39x | Retail 1.92x.",
+    "source": "Groww subscription page (exchange-reported)",
+    "sourceUrl": "https://groww.in/ipo/subscription",
+    "sourceDate": "2026-12-24",
+    "status": "PARTIALLY_VERIFIED",
+    "note": null
+  },
+  {
+    "id": 4,
+    "ipoId": 1,
+    "claim": "Full RHP due diligence (financials, OFS split, related-party txns, auditors).",
+    "source": "RHP not yet processed by this platform",
+    "sourceUrl": null,
+    "sourceDate": null,
+    "status": "DATA_UNAVAILABLE",
+    "note": "Fundamental AI score waits for verified RHP inputs."
+  },
+  {
+    "id": 5,
+    "ipoId": 2,
+    "claim": "Price band ₹129–136; subscription 22–24 Dec 2026; listing 30 Dec 2026.",
+    "source": "Zerodha IPO directory",
+    "sourceUrl": "https://zerodha.com/ipo",
+    "sourceDate": "2026-12-24",
+    "status": "PARTIALLY_VERIFIED",
+    "note": null
+  },
+  {
+    "id": 6,
+    "ipoId": 2,
+    "claim": "Issue size ₹134.64 Cr.",
+    "source": "Moneycontrol IPO tracker",
+    "sourceUrl": "https://www.moneycontrol.com/ipo",
+    "sourceDate": "2026-12-23",
+    "status": "PARTIALLY_VERIFIED",
+    "note": null
+  },
+  {
+    "id": 7,
+    "ipoId": 2,
+    "claim": "Subscription: Total 1.01x | QIB 1.00x | NII 0.61x | Retail 1.18x — barely subscribed.",
+    "source": "Groww subscription page",
+    "sourceUrl": "https://groww.in/ipo/subscription",
+    "sourceDate": "2026-12-24",
+    "status": "PARTIALLY_VERIFIED",
+    "note": null
+  },
+  {
+    "id": 8,
+    "ipoId": 2,
+    "claim": "Full RHP due diligence.",
+    "source": "RHP not yet processed",
+    "sourceUrl": null,
+    "sourceDate": null,
+    "status": "DATA_UNAVAILABLE",
+    "note": null
+  },
+  {
+    "id": 9,
+    "ipoId": 3,
+    "claim": "Price band ₹93–98; subscription 22–24 Dec 2026; listing 30 Dec 2026.",
+    "source": "Zerodha IPO directory",
+    "sourceUrl": "https://zerodha.com/ipo",
+    "sourceDate": "2026-12-24",
+    "status": "PARTIALLY_VERIFIED",
+    "note": null
+  },
+  {
+    "id": 10,
+    "ipoId": 3,
+    "claim": "Issue size ~₹3,409.5 Cr (~$400m class).",
+    "source": "Groww / SDEL offering posts",
+    "sourceUrl": "https://groww.in/ipo/subscription",
+    "sourceDate": "2026-12-24",
+    "status": "PARTIALLY_VERIFIED",
+    "note": "Large size consistent across Groww and Instagram offering decks; verify against RHP."
+  },
+  {
+    "id": 11,
+    "ipoId": 3,
+    "claim": "Mid-window subscription (24 Dec): Total 0.25x | QIB 0.00x | NII 0.29x | Retail 0.95x.",
+    "source": "Groww subscription page",
+    "sourceUrl": "https://groww.in/ipo/subscription",
+    "sourceDate": "2026-12-24",
+    "status": "PARTIALLY_VERIFIED",
+    "note": "Snapshot mid-window; QIB bidding typically accelerates on the final day."
+  },
+  {
+    "id": 12,
+    "ipoId": 3,
+    "claim": "Full RHP due diligence.",
+    "source": "RHP not yet processed",
+    "sourceUrl": null,
+    "sourceDate": null,
+    "status": "DATA_UNAVAILABLE",
+    "note": null
+  },
+  {
+    "id": 13,
+    "ipoId": 4,
+    "claim": "Fixed price ₹84; issue ₹47.07 Cr; BSE SME; 22–24 Dec 2026; listing 30 Dec 2026.",
+    "source": "Zerodha IPO directory / Groww",
+    "sourceUrl": "https://zerodha.com/ipo",
+    "sourceDate": "2026-12-24",
+    "status": "PARTIALLY_VERIFIED",
+    "note": null
+  },
+  {
+    "id": 14,
+    "ipoId": 4,
+    "claim": "Subscription category split.",
+    "source": "Groww subscription page",
+    "sourceUrl": null,
+    "sourceDate": "2026-12-24",
+    "status": "DATA_UNAVAILABLE",
+    "note": "Category split not yet captured from tracker."
+  },
+  {
+    "id": 15,
+    "ipoId": 4,
+    "claim": "Full RHP due diligence.",
+    "source": "RHP not yet processed",
+    "sourceUrl": null,
+    "sourceDate": null,
+    "status": "DATA_UNAVAILABLE",
+    "note": null
+  },
+  {
+    "id": 16,
+    "ipoId": 5,
+    "claim": "Price band ₹68–72; 21–23 Dec 2026; listing 29 Dec 2026.",
+    "source": "Zerodha IPO directory",
+    "sourceUrl": "https://zerodha.com/ipo",
+    "sourceDate": "2026-12-24",
+    "status": "PARTIALLY_VERIFIED",
+    "note": null
+  },
+  {
+    "id": 17,
+    "ipoId": 5,
+    "claim": "Subscription: Total 1.11x | QIB 2.46x | NII 2.97x | Retail 0.24x.",
+    "source": "Groww subscription page",
+    "sourceUrl": "https://groww.in/ipo/subscription",
+    "sourceDate": "2026-12-24",
+    "status": "PARTIALLY_VERIFIED",
+    "note": null
+  },
+  {
+    "id": 18,
+    "ipoId": 5,
+    "claim": "Full RHP due diligence.",
+    "source": "RHP not yet processed",
+    "sourceUrl": null,
+    "sourceDate": null,
+    "status": "DATA_UNAVAILABLE",
+    "note": null
+  },
+  {
+    "id": 19,
+    "ipoId": 6,
+    "claim": "Price band ₹102–108; 21–23 Dec 2026; listing 29 Dec 2026.",
+    "source": "Zerodha IPO directory",
+    "sourceUrl": "https://zerodha.com/ipo",
+    "sourceDate": "2026-12-24",
+    "status": "PARTIALLY_VERIFIED",
+    "note": null
+  },
+  {
+    "id": 20,
+    "ipoId": 6,
+    "claim": "Subscription: Total 3.71x | QIB 4.35x | NII 2.59x | Retail 4.40x.",
+    "source": "Groww subscription page",
+    "sourceUrl": "https://groww.in/ipo/subscription",
+    "sourceDate": "2026-12-24",
+    "status": "PARTIALLY_VERIFIED",
+    "note": null
+  },
+  {
+    "id": 21,
+    "ipoId": 6,
+    "claim": "Full RHP due diligence.",
+    "source": "RHP not yet processed",
+    "sourceUrl": null,
+    "sourceDate": null,
+    "status": "DATA_UNAVAILABLE",
+    "note": null
+  },
+  {
+    "id": 22,
+    "ipoId": 7,
+    "claim": "Price band ₹252–265; subscription 28–30 Dec 2026; listing 4 Jan 2027.",
+    "source": "Zerodha IPO directory",
+    "sourceUrl": "https://zerodha.com/ipo",
+    "sourceDate": "2026-12-24",
+    "status": "PARTIALLY_VERIFIED",
+    "note": null
+  },
+  {
+    "id": 23,
+    "ipoId": 7,
+    "claim": "Issue size / OFS split.",
+    "source": "Not yet disclosed to this platform",
+    "sourceUrl": null,
+    "sourceDate": null,
+    "status": "DATA_UNAVAILABLE",
+    "note": null
+  },
+  {
+    "id": 24,
+    "ipoId": 8,
+    "claim": "Price band ₹2,061–2,165; total IPO ₹10,602.65 Cr (offer for sale by Prudential Corporation).",
+    "source": "Business Standard",
+    "sourceUrl": "https://www.business-standard.com/markets/ipo/prudential-corporation-set-to-earn-10593-cr-from-icici-prudential-amc-ipo-125121200491_1.html",
+    "sourceDate": "2026-12-12",
+    "status": "VERIFIED",
+    "note": null
+  },
+  {
+    "id": 25,
+    "ipoId": 8,
+    "claim": "Final subscription 39.17x (QIB 123.87x, NII 22.04x, Retail 2.53x).",
+    "source": "HDFC Sky / Trendlyne",
+    "sourceUrl": "https://hdfcsky.com/news/icici-prudential-amc-ipo-subscription-status",
+    "sourceDate": "2026-12-16",
+    "status": "PARTIALLY_VERIFIED",
+    "note": null
+  },
+  {
+    "id": 26,
+    "ipoId": 8,
+    "claim": "GMP ₹198 (≈9.2% of issue price) on 12 Dec 2026 — grey market, unofficial.",
+    "source": "NDTV Profit",
+    "sourceUrl": null,
+    "sourceDate": "2026-12-12",
+    "status": "UNVERIFIED",
+    "note": null
+  },
+  {
+    "id": 27,
+    "ipoId": 8,
+    "claim": "Day-1 close ₹2,585.90 NSE / ₹2,586.70 BSE ≈ +19.4% over issue price.",
+    "source": "The Hindu BusinessLine",
+    "sourceUrl": "https://www.thehindubusinessline.com/markets/icici-prudential-amc-makes-stellar-market-debut-amid-strong-demand/article70414465.ece",
+    "sourceDate": "2026-12-19",
+    "status": "PARTIALLY_VERIFIED",
+    "note": null
+  },
+  {
+    "id": 28,
+    "ipoId": 8,
+    "claim": "Exact open/close/listing dates.",
+    "source": "Inferred from T+3 settlement + press timeline",
+    "sourceUrl": null,
+    "sourceDate": null,
+    "status": "UNVERIFIED",
+    "note": "Open 12 Dec, close 16 Dec, listing 19 Dec consistent with all reports but not exchange-confirmed here."
+  },
+  {
+    "id": 29,
+    "ipoId": 8,
+    "claim": "Pure OFS (100%) — no fresh issue for the company.",
+    "source": "Business Standard (same report)",
+    "sourceUrl": null,
+    "sourceDate": null,
+    "status": "PARTIALLY_VERIFIED",
+    "note": null
+  },
+  {
+    "id": 30,
+    "ipoId": 9,
+    "claim": "Price band ₹129–136, lot 110; ₹8,981 Cr; subscription 19–23 Nov 2026.",
+    "source": "Economic Times / iporise",
+    "sourceUrl": "https://www.iporise.com/ipo/mahanadi-coalfields-ipo/subscription",
+    "sourceDate": "2026-11-23",
+    "status": "PARTIALLY_VERIFIED",
+    "note": null
+  },
+  {
+    "id": 31,
+    "ipoId": 9,
+    "claim": "Final subscription 1.52x (QIB 4.95x, Retail 0.46x).",
+    "source": "Economic Times / Business Today",
+    "sourceUrl": "https://economictimes.indiatimes.com/topic/mahanadi-coalfields-ipo-subscription-status",
+    "sourceDate": "2026-11-23",
+    "status": "PARTIALLY_VERIFIED",
+    "note": null
+  },
+  {
+    "id": 32,
+    "ipoId": 9,
+    "claim": "Listed at +11.47% (≈₹151.6 vs issue ₹136).",
+    "source": "Lakshmishree market update (social)",
+    "sourceUrl": "https://www.threads.com/@lakshmishree_group",
+    "sourceDate": "2026-11-26",
+    "status": "UNVERIFIED",
+    "note": "Single social source; price derived from gain. Cross-check on exchange when available."
+  },
+  {
+    "id": 33,
+    "ipoId": 9,
+    "claim": "Full RHP due diligence.",
+    "source": "RHP not yet processed",
+    "sourceUrl": null,
+    "sourceDate": null,
+    "status": "DATA_UNAVAILABLE",
+    "note": null
+  },
+  {
+    "id": 34,
+    "ipoId": 10,
+    "claim": "Issue price ₹112; listed 23 Dec 2026 ≈ ₹114 (+1.82%).",
+    "source": "5paisa recently-listed tracker",
+    "sourceUrl": "https://www.5paisa.com/ipo/recently-listed-ipo",
+    "sourceDate": "2026-12-24",
+    "status": "PARTIALLY_VERIFIED",
+    "note": null
+  },
+  {
+    "id": 35,
+    "ipoId": 10,
+    "claim": "Issue size, subscription, RHP due diligence.",
+    "source": "Not yet captured",
+    "sourceUrl": null,
+    "sourceDate": null,
+    "status": "DATA_UNAVAILABLE",
+    "note": null
+  },
+  {
+    "id": 36,
+    "ipoId": 11,
+    "claim": "Issue price ₹71; listed 23 Dec 2026 ≈ ₹70 (-1.39%).",
+    "source": "5paisa recently-listed tracker",
+    "sourceUrl": "https://www.5paisa.com/ipo/recently-listed-ipo",
+    "sourceDate": "2026-12-24",
+    "status": "PARTIALLY_VERIFIED",
+    "note": null
+  },
+  {
+    "id": 37,
+    "ipoId": 11,
+    "claim": "Issue size, subscription, RHP due diligence.",
+    "source": "Not yet captured",
+    "sourceUrl": null,
+    "sourceDate": null,
+    "status": "DATA_UNAVAILABLE",
+    "note": null
+  },
+  {
+    "id": 38,
+    "ipoId": 12,
+    "claim": "Issue price ₹180; listed 22 Dec 2026 ≈ ₹167 (-7.22%).",
+    "source": "5paisa recently-listed tracker",
+    "sourceUrl": "https://www.5paisa.com/ipo/recently-listed-ipo",
+    "sourceDate": "2026-12-24",
+    "status": "PARTIALLY_VERIFIED",
+    "note": null
+  },
+  {
+    "id": 39,
+    "ipoId": 12,
+    "claim": "Issue size, subscription, RHP due diligence.",
+    "source": "Not yet captured",
+    "sourceUrl": null,
+    "sourceDate": null,
+    "status": "DATA_UNAVAILABLE",
+    "note": null
+  },
+  {
+    "id": 40,
+    "ipoId": 13,
+    "claim": "IPO fully subscribed on day one; ~$604m (₹5,421 Cr) issue.",
+    "source": "Reuters",
+    "sourceUrl": "https://www.reuters.com/world/india/indian-e-commerce-platform-meeshos-604-mln-ipo-fully-subscribed-day-one-2025-12-03",
+    "sourceDate": "2025-12-03",
+    "status": "VERIFIED",
+    "note": null
+  },
+  {
+    "id": 41,
+    "ipoId": 13,
+    "claim": "Issue price ₹111; listed ₹162.50 (+46.40%) on 10 Dec 2025.",
+    "source": "Investorgain / Kotak Neo",
+    "sourceUrl": "https://www.investorgain.com/gmp/meesho-ipo-gmp/1538",
+    "sourceDate": "2025-12-10",
+    "status": "VERIFIED",
+    "note": null
+  },
+  {
+    "id": 42,
+    "ipoId": 13,
+    "claim": "Price band ₹105–111, lot 135, closed 5 Dec 2025.",
+    "source": "Groww / Chittorgarh",
+    "sourceUrl": "https://www.chittorgarh.com/ipo/meesho-ipo/2516",
+    "sourceDate": "2025-12-05",
+    "status": "VERIFIED",
+    "note": null
+  },
+  {
+    "id": 43,
+    "ipoId": 13,
+    "claim": "Stock up ~148% from issue price at a Dec-2026 record high (before paring).",
+    "source": "Kotak Neo news",
+    "sourceUrl": "https://www.kotakneo.com/news/stocks/meesho-share-price-hits-fresh-record-high-before-paring-gains-rises-nearly-150-percent-from-ipo-issue-price",
+    "sourceDate": "2026-12",
+    "status": "PARTIALLY_VERIFIED",
+    "note": "Context only; precise 365-day tracking price not yet filed."
+  },
+  {
+    "id": 44,
+    "ipoId": 14,
+    "claim": "Listed 24 Dec 2026 (mainboard).",
+    "source": "5paisa recently-listed tracker",
+    "sourceUrl": "https://www.5paisa.com/ipo/recently-listed-ipo",
+    "sourceDate": "2026-12-24",
+    "status": "PARTIALLY_VERIFIED",
+    "note": null
+  },
+  {
+    "id": 45,
+    "ipoId": 14,
+    "claim": "Listing price / gain.",
+    "source": "Not yet published at capture time",
+    "sourceUrl": null,
+    "sourceDate": null,
+    "status": "DATA_UNAVAILABLE",
+    "note": null
+  },
+  {
+    "id": 46,
+    "ipoId": 15,
+    "claim": "Listed 24 Dec 2026 (mainboard).",
+    "source": "5paisa recently-listed tracker",
+    "sourceUrl": "https://www.5paisa.com/ipo/recently-listed-ipo",
+    "sourceDate": "2026-12-24",
+    "status": "PARTIALLY_VERIFIED",
+    "note": null
+  },
+  {
+    "id": 47,
+    "ipoId": 15,
+    "claim": "Listing price / gain.",
+    "source": "Not yet published at capture time",
+    "sourceUrl": null,
+    "sourceDate": null,
+    "status": "DATA_UNAVAILABLE",
+    "note": null
+  },
+  {
+    "id": 48,
+    "ipoId": 16,
+    "claim": "Listed 24 Dec 2026 (mainboard).",
+    "source": "5paisa recently-listed tracker",
+    "sourceUrl": "https://www.5paisa.com/ipo/recently-listed-ipo",
+    "sourceDate": "2026-12-24",
+    "status": "PARTIALLY_VERIFIED",
+    "note": null
+  },
+  {
+    "id": 49,
+    "ipoId": 16,
+    "claim": "Listing price / gain.",
+    "source": "Not yet published at capture time",
+    "sourceUrl": null,
+    "sourceDate": null,
+    "status": "DATA_UNAVAILABLE",
+    "note": null
+  },
+  {
+    "id": 50,
+    "ipoId": 17,
+    "claim": "Listed 24 Dec 2026 (SME).",
+    "source": "5paisa recently-listed tracker",
+    "sourceUrl": "https://www.5paisa.com/ipo/recently-listed-ipo",
+    "sourceDate": "2026-12-24",
+    "status": "PARTIALLY_VERIFIED",
+    "note": null
+  },
+  {
+    "id": 51,
+    "ipoId": 17,
+    "claim": "Listing price / gain.",
+    "source": "Not yet published at capture time",
+    "sourceUrl": null,
+    "sourceDate": null,
+    "status": "DATA_UNAVAILABLE",
+    "note": null
+  },
+  {
+    "id": 52,
+    "ipoId": 18,
+    "claim": "All financial and IPO data on this page.",
+    "source": "Synthetic demo dataset",
+    "sourceUrl": null,
+    "sourceDate": null,
+    "status": "UNVERIFIED",
+    "note": "Deliberately invented for demonstration, permanently labelled DEMO. Never trade on it."
+  }
+]

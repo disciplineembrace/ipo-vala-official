@@ -1,0 +1,68 @@
+[
+  {
+    "id": 1,
+    "predictionId": 10,
+    "actualListingGainPct": 19.44,
+    "ret30": null,
+    "ret90": null,
+    "ret180": null,
+    "ret365": null,
+    "recordedAt": "2026-12-24T00:00:00.000Z",
+    "source": "Listing gain from cited press/tracker reports (see IPO evidence table)"
+  },
+  {
+    "id": 2,
+    "predictionId": 11,
+    "actualListingGainPct": 11.47,
+    "ret30": null,
+    "ret90": null,
+    "ret180": null,
+    "ret365": null,
+    "recordedAt": "2026-12-24T00:00:00.000Z",
+    "source": "Listing gain from cited press/tracker reports (see IPO evidence table)"
+  },
+  {
+    "id": 3,
+    "predictionId": 12,
+    "actualListingGainPct": 46.4,
+    "ret30": null,
+    "ret90": null,
+    "ret180": null,
+    "ret365": null,
+    "recordedAt": "2026-12-24T00:00:00.000Z",
+    "source": "Listing gain from cited press/tracker reports (see IPO evidence table)"
+  },
+  {
+    "id": 4,
+    "predictionId": 13,
+    "actualListingGainPct": 1.82,
+    "ret30": null,
+    "ret90": null,
+    "ret180": null,
+    "ret365": null,
+    "recordedAt": "2026-12-24T00:00:00.000Z",
+    "source": "Listing gain from cited press/tracker reports (see IPO evidence table)"
+  },
+  {
+    "id": 5,
+    "predictionId": 14,
+    "actualListingGainPct": -1.39,
+    "ret30": null,
+    "ret90": null,
+    "ret180": null,
+    "ret365": null,
+    "recordedAt": "2026-12-24T00:00:00.000Z",
+    "source": "Listing gain from cited press/tracker reports (see IPO evidence table)"
+  },
+  {
+    "id": 6,
+    "predictionId": 15,
+    "actualListingGainPct": -7.22,
+    "ret30": null,
+    "ret90": null,
+    "ret180": null,
+    "ret365": null,
+    "recordedAt": "2026-12-24T00:00:00.000Z",
+    "source": "Listing gain from cited press/tracker reports (see IPO evidence table)"
+  }
+]

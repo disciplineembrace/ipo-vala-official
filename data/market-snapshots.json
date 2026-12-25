@@ -1,0 +1,11 @@
+[
+  {
+    "id": 1,
+    "date": "2026-12-24T00:00:00.000Z",
+    "niftyLevel": null,
+    "change20dPct": null,
+    "sentiment": "RISK_ON",
+    "source": "Trendlyne IPO dashboard (Dec 2026): avg listing gain 11.44% over past 12 months; 260 listed positive vs 99 negative. https://trendlyne.com/ipo/dashboard — index 20-day change not verified, level withheld.",
+    "isDemo": false
+  }
+]

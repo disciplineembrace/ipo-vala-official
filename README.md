@@ -17,6 +17,26 @@ Nothing here is investment advice and nothing guarantees returns.**
 | Python reference engines (FastAPI) | `python-engine/` | numerically identical mirror, 10 parity tests |
 | Database (Prisma 7) | `prisma/` + `db/custom.db` | SQLite locally; Neon PostgreSQL in production |
 | Seed data | `prisma/seed.ts` | real researched IPOs (sourced + dated) + DEMO rows labelled `DEMO` |
+| Dataset (versioned JSON) | `data/` | exported snapshot of every table — the repository carries the data itself, inspectable and diffable |
+
+## The dataset in `data/`
+
+The researched dataset is committed to the repository as JSON (`ipos.json`,
+`evidence-items.json`, `predictions.json`, `outcomes.json`, `scorecards.json`,
+`financials.json`, `gmp-records.json`, `subscription-records.json`,
+`model-versions.json`, `market-snapshots.json` + `manifest.json` with counts
+and provenance). Sources and verification labels
+(`VERIFIED` / `PARTIALLY_VERIFIED` / `UNVERIFIED` / `DATA_UNAVAILABLE`) are
+stored row-by-row in `evidence-items.json`; GMP rows are `UNOFFICIAL` by
+definition; `isDemo: true` rows are synthetic.
+
+- `npm run data:export` — database → `data/*.json` (run after reseeds/updates)
+- `npm run data:import` — `data/*.json` → any target database (SQLite or
+  `DATABASE_URL="postgresql://…" npm run data:import` for Neon/Supabase).
+  Replaces all rows, ids preserved, Postgres sequences re-synced.
+
+Either `npm run seed` (recomputes predictions via the engines) or
+`npm run data:import` (exact snapshot restore) fills a fresh database.
 
 ## Pages
 
@@ -89,11 +109,13 @@ on every Vercel build (`npm run vercel-build`).
 
 1. **Neon** (or Supabase) — create the project, copy the pooled connection
    string (`postgresql://…?sslmode=require`).
-2. **Push schema + seed data into Neon** (from your machine, with the
+2. **Push schema + data into Neon** (from your machine, with the
    connection string in `.env` or inline — never commit it):
    ```bash
-   DATABASE_URL="postgresql://…" npm run db:pg:push    # create tables
-   DATABASE_URL="postgresql://…" npm run db:pg:seed    # researched + demo data
+   DATABASE_URL="postgresql://…" npm run db:pg:push      # create tables
+   DATABASE_URL="postgresql://…" npm run db:pg:seed      # engine-computed seed
+   # — or restore the committed snapshot exactly:
+   DATABASE_URL="postgresql://…" npm run data:import
    ```
 3. **GitHub** — push this repo:
    ```bash
@@ -120,6 +142,8 @@ on every Vercel build (`npm run vercel-build`).
 | `npm run db:pg:generate` | derive postgres schema + regenerate client |
 | `npm run db:pg:push` | push schema to Neon/Supabase |
 | `npm run db:pg:seed` | seed Neon/Supabase |
+| `npm run data:export` | database → versioned JSON in `data/` |
+| `npm run data:import` | `data/*.json` → any database (exact restore) |
 | `npm run vercel-build` | exactly what Vercel runs |
 
 ## API surface

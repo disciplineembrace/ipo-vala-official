@@ -1,0 +1,17 @@
+{
+  "exportedAt": "2026-12-25T04:45:22.900Z",
+  "source": "Researched from published sources (exchange-reported / tracker reports, captured 2026-12-24). GMP rows are UNOFFICIAL by definition. Rows with isDemo=true are synthetic DEMO data. Verification labels live in evidence-items.json.",
+  "tables": {
+    "model-versions.json": 3,
+    "market-snapshots.json": 1,
+    "ipos.json": 18,
+    "financials.json": 3,
+    "gmp-records.json": 1,
+    "subscription-records.json": 7,
+    "predictions.json": 15,
+    "outcomes.json": 6,
+    "scorecards.json": 6,
+    "evidence-items.json": 52,
+    "admin-actions.json": 0
+  }
+}
