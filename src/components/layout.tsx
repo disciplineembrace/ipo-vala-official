@@ -97,7 +97,8 @@ const MORE_NAV: {
     | "nav_tracker"
     | "nav_database"
     | "nav_accuracy"
-    | "nav_admin";
+    | "nav_admin"
+    | "nav_ai_settings";
 }[] = [
   { href: "/listing-ai", key: "nav_listing_ai" },
   { href: "/fundamental-ai", key: "nav_fundamental_ai" },
@@ -105,6 +106,7 @@ const MORE_NAV: {
   { href: "/database", key: "nav_database" },
   { href: "/accuracy", key: "nav_accuracy" },
   { href: "/admin", key: "nav_admin" },
+  { href: "/admin/ai", key: "nav_ai_settings" },
 ];
 
 const ALL_NAV = [...PRIMARY_NAV, ...MORE_NAV];

@@ -24,6 +24,7 @@ export const dictionary = {
     nav_database: "Historical Database",
     nav_accuracy: "Accuracy Dashboard",
     nav_admin: "Admin",
+    nav_ai_settings: "AI Settings",
     hero_title: "Smart IPO Investing, Simplified.",
     hero_tag: "Fast. Facts. Trust.",
     hero_sub:
@@ -186,6 +187,7 @@ export const dictionary = {
     nav_database: "ઐતિહાસિક ડેટાબેઝ",
     nav_accuracy: "એક્યુરસી ડેશબોર્ડ",
     nav_admin: "એડમિન",
+    nav_ai_settings: "AI સેટિંગ્સ",
     hero_title: "સ્માર્ટ IPO ઇન્વેસ્ટિંગ, સરળ બનાવેલું.",
     hero_tag: "ઝડપ. તથ્યો. વિશ્વાસ.",
     hero_sub:

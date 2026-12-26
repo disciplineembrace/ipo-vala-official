@@ -16,7 +16,10 @@
     "data:export": "tsx scripts/export-data.ts",
     "data:import": "tsx scripts/import-data.ts",
     "db:verify": "tsx scripts/verify-neon.ts",
-    "vercel-build": "npm run db:pg:generate && next build"
+    "vercel-build": "npm run db:pg:generate && next build",
+    "test:ai": "tsx scripts/test-ai-gateway.ts",
+    "neon:sql": "tsx scripts/neon-sql.ts",
+    "neon:verify": "tsx scripts/verify-neon-live.ts"
   },
   "dependencies": {
     "@neondatabase/serverless": "^1.2.2",

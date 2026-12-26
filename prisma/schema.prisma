@@ -242,3 +242,73 @@ model AdminAction {
   detail    String
   createdAt DateTime @default(now())
 }
+
+// ---------------------------------------------------------------------------
+// MULTI-AI GATEWAY (additive — never replaces or mutates existing tables)
+// ---------------------------------------------------------------------------
+
+// One row per AI provider in the central gateway. API keys are NEVER stored
+// in plaintext: `encKey` holds AES-256-GCM ciphertext produced by
+// src/lib/ai/vault.ts with AI_ENCRYPTION_KEY (server-side env only).
+model AiProvider {
+  id             Int       @id @default(autoincrement())
+  key            String    @unique // gemini | groq | openrouter | ...
+  name           String
+  protocol       String // openai | gemini | cohere | cloudflare | local
+  baseUrl        String?
+  model          String? // preferred model id (admin-editable)
+  enabled        Boolean   @default(false)
+  role           String    @default("fallback") // primary | fallback | off
+  priority       Int       @default(100) // lower = tried earlier in the chain
+  status         String    @default("INACTIVE") // ACTIVE | INACTIVE | QUOTA_EXCEEDED | ERROR | TESTING
+  isFreeTier     Boolean   @default(true)
+  freeNotes      String? // provider-specific free-limit description
+  paidApproved   Boolean   @default(false) // admin approval gate for paid use
+  paidApprovedAt DateTime?
+  paidApprovedBy String?
+  lastTestAt     DateTime?
+  lastTestOk     Boolean?
+  lastError      String?
+  latencyMs      Int?
+  encKey         String? // AES-256-GCM ciphertext "iv:tag:ct" (hex)
+  keyHint        String? // masked hint only, e.g. "…wK9f"
+  config         String? // JSON provider-specific extras (accountId, …)
+  createdAt      DateTime  @default(now())
+  updatedAt      DateTime  @updatedAt
+}
+
+// Every gateway call (tests + feature runs) is logged here for token/request
+// tracking. Denormalized providerKey on purpose: logs survive provider edits.
+model AiUsageLog {
+  id               Int      @id @default(autoincrement())
+  providerKey      String
+  model            String?
+  feature          String // test | listing-ai | fundamental-ai | validate | chat
+  status           String // OK | RATE_LIMITED | QUOTA_EXCEEDED | ERROR | PAID_BLOCKED | NO_PROVIDER
+  promptTokens     Int      @default(0)
+  completionTokens Int      @default(0)
+  totalTokens      Int      @default(0)
+  latencyMs        Int?
+  error            String?
+  createdAt        DateTime @default(now())
+}
+
+// Saved AI research outputs (Listing AI / Fundamental AI / validation runs).
+// AI text is stored as a RESEARCH RUN only — it never overwrites the
+// researched facts in Ipo/EvidenceItem/…, so no fabricated data can leak
+// into the evidence-based dataset.
+model AiResearchRun {
+  id              Int      @id @default(autoincrement())
+  ipoId           Int?
+  ipoSlug         String?
+  engine          String // LISTING_AI | FUNDAMENTAL_AI | VALIDATION | CHAT
+  providerKey     String
+  modelName       String
+  promptHash      String
+  inputJson       String? // exact prompt inputs for auditability
+  outputText      String
+  validationLabel String? // VERIFIED | PARTIALLY_VERIFIED | UNVERIFIED | DATA_UNAVAILABLE (as labeled by the model)
+  status          String // OK | ERROR
+  error           String?
+  createdAt       DateTime @default(now())
+}
