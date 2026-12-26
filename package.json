@@ -15,10 +15,13 @@
     "db:pg:seed": "tsx prisma/seed.ts",
     "data:export": "tsx scripts/export-data.ts",
     "data:import": "tsx scripts/import-data.ts",
+    "db:verify": "tsx scripts/verify-neon.ts",
     "vercel-build": "npm run db:pg:generate && next build"
   },
   "dependencies": {
+    "@neondatabase/serverless": "^1.2.2",
     "@prisma/adapter-better-sqlite3": "^7.10.1",
+    "@prisma/adapter-neon": "^7.10.1",
     "@prisma/adapter-pg": "^7.10.1",
     "@prisma/client": "^7.10.1",
     "better-sqlite3": "^13.2.0",
