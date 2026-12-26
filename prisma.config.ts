@@ -8,11 +8,11 @@ import { defineConfig } from "prisma/config";
 //     DATABASE_URL. Both strings point at the SAME database.
 //   - Local SQLite development: neither var set -> file URL below.
 //
-// When the target is PostgreSQL, CLI commands use the Neon HTTP driver
-// adapter (@prisma/adapter-neon, HTTPS/443) instead of a raw TCP/5432
-// connection — required in hosting sandboxes where only 443 is open, and
-// it also survives Neon's cold-start suspension. Set NEON_ALLOW_TCP=1 on
-// networks where raw TCP is preferred.
+// Prisma 7.10 CLI talks to PostgreSQL natively (bundled postgres.js
+// executor created from datasource.url) — no CLI adapter config exists
+// or is needed in this version. NOTE: this requires TCP/5432 egress.
+// In sandboxes where only 443 is open, use scripts/neon-sql.ts instead
+// (Neon HTTP driver) for introspection / DDL / data verification.
 
 const pgUrl =
   process.env.DIRECT_DATABASE_URL ?? process.env.DATABASE_URL ?? "";
@@ -20,16 +20,6 @@ const isPostgres = pgUrl.startsWith("postgres://") || pgUrl.startsWith("postgres
 
 export default defineConfig({
   schema: path.join("prisma", "schema.prisma"),
-  migrations: isPostgres
-    ? {
-        // CLI driver adapter (Prisma 7 pattern): db push / db pull /
-        // migrate run through the Neon HTTP driver.
-        adapter: async () => {
-          const { PrismaNeon } = await import("@prisma/adapter-neon");
-          return new PrismaNeon({ connectionString: pgUrl });
-        },
-      }
-    : undefined,
   datasource: {
     url: isPostgres ? pgUrl : pgUrl || "file:/home/z/my-project/db/custom.db",
   },
