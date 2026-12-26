@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-25T04:45:22.900Z",
+  "exportedAt": "2026-12-26T17:35:16.110Z",
   "source": "Researched from published sources (exchange-reported / tracker reports, captured 2026-12-24). GMP rows are UNOFFICIAL by definition. Rows with isDemo=true are synthetic DEMO data. Verification labels live in evidence-items.json.",
   "tables": {
     "model-versions.json": 3,

@@ -10,7 +10,7 @@
     "missingData": "[]",
     "verdict": "APPLY",
     "rationale": "Score 78/100 with 100 of 100 points assessable from currently verified data (coverage 100%). Quality ratio on assessable points: 78/100. Missing-data points score zero on the fixed scale and are listed separately, as designed.",
-    "createdAt": "2026-12-25T04:45:18.233Z"
+    "createdAt": "2026-12-26T17:28:56.827Z"
   },
   {
     "id": 2,
@@ -23,7 +23,7 @@
     "missingData": "[\"businessQuality (RHP reading)\",\"industryTailwind (RHP reading)\",\"revenue FY-2..FY0\",\"PAT FY-2..FY0\",\"revenue & PAT prior-year margins\",\"ROE FY0\",\"CFO & PAT history\",\"year-wise CFO signs\",\"managementTrackRecord (RHP reading)\",\"promoterHoldingPct\",\"pledgePct\",\"relatedPartyTxnPct\",\"auditorTier\",\"boardIndependent\",\"pe + peerPe\",\"topCustomerPct\",\"top3CustomersPct\",\"topSupplierPct\",\"orderBookToRevenue\",\"orderBookTrend\",\"debt, equity\",\"ebitda, debt (interest-coverage proxy)\",\"materialLitigation (RHP legal proceedings)\",\"growthVisibility (RHP objects of issue)\",\"revenue FY-2..FY0\",\"ofsPct\",\"freshForGrowthPct (objects of the issue)\"]",
     "verdict": "INSUFFICIENT_DATA",
     "rationale": "RHP-level inputs (financials, OFS, concentration, auditors) not yet verified by this platform — score withheld by design. Listing AI still runs on captured demand data.",
-    "createdAt": "2026-12-25T04:45:18.235Z"
+    "createdAt": "2026-12-26T17:28:56.850Z"
   },
   {
     "id": 3,
@@ -36,7 +36,7 @@
     "missingData": "[\"businessQuality (RHP reading)\",\"industryTailwind (RHP reading)\",\"revenue FY-2..FY0\",\"PAT FY-2..FY0\",\"revenue & PAT prior-year margins\",\"ROE FY0\",\"CFO & PAT history\",\"year-wise CFO signs\",\"managementTrackRecord (RHP reading)\",\"promoterHoldingPct\",\"pledgePct\",\"relatedPartyTxnPct\",\"auditorTier\",\"boardIndependent\",\"pe + peerPe\",\"topCustomerPct\",\"top3CustomersPct\",\"topSupplierPct\",\"orderBookToRevenue\",\"orderBookTrend\",\"debt, equity\",\"ebitda, debt (interest-coverage proxy)\",\"materialLitigation (RHP legal proceedings)\",\"growthVisibility (RHP objects of issue)\",\"revenue FY-2..FY0\",\"ofsPct\",\"freshForGrowthPct (objects of the issue)\"]",
     "verdict": "INSUFFICIENT_DATA",
     "rationale": "RHP-level inputs (financials, OFS, concentration, auditors) not yet verified by this platform — score withheld by design. Listing AI still runs on captured demand data.",
-    "createdAt": "2026-12-25T04:45:18.236Z"
+    "createdAt": "2026-12-26T17:28:56.851Z"
   },
   {
     "id": 4,
@@ -49,7 +49,7 @@
     "missingData": "[\"businessQuality (RHP reading)\",\"industryTailwind (RHP reading)\",\"revenue FY-2..FY0\",\"PAT FY-2..FY0\",\"revenue & PAT prior-year margins\",\"ROE FY0\",\"CFO & PAT history\",\"year-wise CFO signs\",\"managementTrackRecord (RHP reading)\",\"promoterHoldingPct\",\"pledgePct\",\"relatedPartyTxnPct\",\"auditorTier\",\"boardIndependent\",\"pe + peerPe\",\"topCustomerPct\",\"top3CustomersPct\",\"topSupplierPct\",\"orderBookToRevenue\",\"orderBookTrend\",\"debt, equity\",\"ebitda, debt (interest-coverage proxy)\",\"materialLitigation (RHP legal proceedings)\",\"growthVisibility (RHP objects of issue)\",\"revenue FY-2..FY0\",\"ofsPct\",\"freshForGrowthPct (objects of the issue)\"]",
     "verdict": "INSUFFICIENT_DATA",
     "rationale": "RHP-level inputs (financials, OFS, concentration, auditors) not yet verified by this platform — score withheld by design. Listing AI still runs on captured demand data.",
-    "createdAt": "2026-12-25T04:45:18.237Z"
+    "createdAt": "2026-12-26T17:28:56.851Z"
   },
   {
     "id": 5,
@@ -62,7 +62,7 @@
     "missingData": "[\"businessQuality (RHP reading)\",\"industryTailwind (RHP reading)\",\"revenue FY-2..FY0\",\"PAT FY-2..FY0\",\"revenue & PAT prior-year margins\",\"ROE FY0\",\"CFO & PAT history\",\"year-wise CFO signs\",\"managementTrackRecord (RHP reading)\",\"promoterHoldingPct\",\"pledgePct\",\"relatedPartyTxnPct\",\"auditorTier\",\"boardIndependent\",\"pe + peerPe\",\"topCustomerPct\",\"top3CustomersPct\",\"topSupplierPct\",\"orderBookToRevenue\",\"orderBookTrend\",\"debt, equity\",\"ebitda, debt (interest-coverage proxy)\",\"materialLitigation (RHP legal proceedings)\",\"growthVisibility (RHP objects of issue)\",\"revenue FY-2..FY0\",\"ofsPct\",\"freshForGrowthPct (objects of the issue)\"]",
     "verdict": "INSUFFICIENT_DATA",
     "rationale": "RHP-level inputs (financials, OFS, concentration, auditors) not yet verified by this platform — score withheld by design. Listing AI still runs on captured demand data.",
-    "createdAt": "2026-12-25T04:45:18.237Z"
+    "createdAt": "2026-12-26T17:28:56.852Z"
   },
   {
     "id": 6,
@@ -75,6 +75,6 @@
     "missingData": "[\"businessQuality (RHP reading)\",\"industryTailwind (RHP reading)\",\"revenue FY-2..FY0\",\"PAT FY-2..FY0\",\"revenue & PAT prior-year margins\",\"ROE FY0\",\"CFO & PAT history\",\"year-wise CFO signs\",\"managementTrackRecord (RHP reading)\",\"promoterHoldingPct\",\"pledgePct\",\"relatedPartyTxnPct\",\"auditorTier\",\"boardIndependent\",\"pe + peerPe\",\"topCustomerPct\",\"top3CustomersPct\",\"topSupplierPct\",\"orderBookToRevenue\",\"orderBookTrend\",\"debt, equity\",\"ebitda, debt (interest-coverage proxy)\",\"materialLitigation (RHP legal proceedings)\",\"growthVisibility (RHP objects of issue)\",\"revenue FY-2..FY0\",\"ofsPct\",\"freshForGrowthPct (objects of the issue)\"]",
     "verdict": "INSUFFICIENT_DATA",
     "rationale": "RHP-level inputs (financials, OFS, concentration, auditors) not yet verified by this platform — score withheld by design. Listing AI still runs on captured demand data.",
-    "createdAt": "2026-12-25T04:45:18.238Z"
+    "createdAt": "2026-12-26T17:28:56.860Z"
   }
 ]
